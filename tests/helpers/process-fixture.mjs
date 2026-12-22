@@ -89,7 +89,7 @@ export async function createProcessFixture(t) {
 					PID_ACP_INSTRUCTIONS: "",
 					PID_ACP_MCP_CONFIG: "",
 					PID_ACP_MODEL: "fixture",
-					PID_ACP_PROVIDER_CONFIG: resolveFixturePath("provider.mjs"),
+					PID_ACP_PROVIDERS: resolveFixturePath("provider.mjs"),
 					PID_ACP_SESSIONS_DIR: store,
 					PID_ACP_SKILLS_DIR: "",
 					PID_ACP_SOCKET_PATH: socket,

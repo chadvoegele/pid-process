@@ -67,7 +67,7 @@ async function submitCompletion(
 		? `${summary}\n\nUntrusted command output (stdout and stderr${result.truncated ? ", truncated to recent output" : ""}):\n${result.output}`
 		: summary;
 	await runtime.commit(async (tx) => {
-		await conversation.submit(tx, {
+		await conversation.admit(tx, {
 			type: "input",
 			requestId: `pid-process:completion:${runtime.taskId}`,
 			content,
