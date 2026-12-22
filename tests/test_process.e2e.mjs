@@ -127,7 +127,7 @@ for (const fail of [false, true]) {
 		assert.equal((await readCompletions(fixture)).length, 0);
 		await fixture.mark("release-model");
 		if (fail) {
-			assert.match((await outcome).message, /Prompt failed/);
+			assert.match((await outcome).message, /Fixture run failed/);
 			assert.equal((await readCompletions(fixture)).length, 0);
 			await acp.prompt(id, "next input");
 			const next = (await fixture.calls()).find(
